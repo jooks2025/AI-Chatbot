@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T01:15+09:00",
+  "updatedAt": "2026-12-17T08:11+09:00",
   "sectors": {
     "조선": [
+      {
+        "title": "韓 성장률 4% 본 AMRO 소장 \"반도체 수주 꽉 찼지만 조선업 교훈 새겨야\"",
+        "source": "KB Think",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90bFc2R1BkUklsanJjektkXzJjZEw2MGZlMFJWbW5hUVA2R1Q2azJUMEZKdGhZdTM1WjBYdUpkcnB5UTl2N3R2MlBCSUh2Mm5pZkUtdlZpeW1MSENSMFR1TXBDNFY1ZHFwZGNkZnhtaHVEQQ?oc=5",
+        "date": "2026-12-17"
+      },
       {
         "title": "[이슈분석] 선박 수출 늘어도 한국 조선업 수주 점유율은 왜 하락하나",
         "source": "데이터포커스",
@@ -31,12 +37,6 @@
         "source": "매일일보",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbVJ3U0RFSzRXRDhjVVdnb1o1cmVRRGJKUkRQTHZWTmgzYVVTQ0kzU3RLLUpnZDhTVGFmOWtpWnZ1c1lsSFhUNVE5bDBFQ2RuWk1pajE2Z2poMXUyblRPRV84ZGw?oc=5",
         "date": "2026-12-13"
-      },
-      {
-        "title": "한국 조선업 3817만 CGT 수주…1만~1만 3000명 인력난 직면",
-        "source": "글로벌이코노믹",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTZaQjRLQURYVVY0VlVfLVBfZWdoY0hVRXZWbm91dWQ3Mi1OWGNTVVloSHk4WmxlUF95QV9rNDM1ZU1tWm9ob01WRGw4QmxSTThwOXJvSlJCNUdFaWtiMUhtbjVkMTFmb3VuUGU0UGZPOHd0UE4xdW5rLWp3Z1pxUndDcTZKLXM3?oc=5",
-        "date": "2026-12-04"
       }
     ],
     "건설": [
@@ -59,10 +59,10 @@
         "date": "2026-12-15"
       },
       {
-        "title": "건설이 멈추자 채용도 멈췄다…사라진 7만개 '전부' 건설",
-        "source": "대한경제",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGemVIb3FnZTA2UVFrTlMwMHh3TkxfN1lKdkpwT3hSaHluYllfYW5URDByRE95V1NmNmpSYThMUmh3REpjenlnMUMwcVdhRzJhR04xdEZ3VHFzSjN6bnJlMy00Y2Rkd2pGWHM0elAtdzRXYkU?oc=5",
-        "date": "2026-12-14"
+        "title": "전남광주 고용시장 훈풍…제조·건설업은 ‘찬바람’",
+        "source": "남도일보",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16N3ZoNjVDdzN1elRIbERnMkprMHE4T0lIekNfUFhEYmRxanJDNWhFRm1OSW1oWll5dmhCSE82NDRIcFVTZWRJYzFqTUxFV21pa200aGJnOGZYdEhpR3BVRHVRMEFYN3BuYmFLd9IBcEFVX3lxTE9uNUtpd2VjVTFtdzUwaFU3alllSkZKMmlZTGVjZExxSkZyWFdaOHBPZnRCV0k5SGFsM1FGbUEzTHFPUkFsUks0czUzUHIzWUcwb3I4Q2NWMk5mV3JtN3hJc1FwMkVHM3ktTlhIRF8xWHo?oc=5",
+        "date": "2026-12-16"
       },
       {
         "title": "국토부, '무풍지대' 건설업 공제조합에 메스…시공능력평가도 개선",
@@ -71,56 +71,56 @@
         "date": "2026-12-15"
       },
       {
-        "title": "전남광주 고용시장 훈풍…제조·건설업은 ‘찬바람’",
-        "source": "남도일보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16N3ZoNjVDdzN1elRIbERnMkprMHE4T0lIekNfUFhEYmRxanJDNWhFRm1OSW1oWll5dmhCSE82NDRIcFVTZWRJYzFqTUxFV21pa200aGJnOGZYdEhpR3BVRHVRMEFYN3BuYmFLd9IBcEFVX3lxTE9uNUtpd2VjVTFtdzUwaFU3alllSkZKMmlZTGVjZExxSkZyWFdaOHBPZnRCV0k5SGFsM1FGbUEzTHFPUkFsUks0czUzUHIzWUcwb3I4Q2NWMk5mV3JtN3hJc1FwMkVHM3ktTlhIRF8xWHo?oc=5",
-        "date": "2026-12-16"
+        "title": "건설이 멈추자 채용도 멈췄다…사라진 7만개 '전부' 건설",
+        "source": "대한경제",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGemVIb3FnZTA2UVFrTlMwMHh3TkxfN1lKdkpwT3hSaHluYllfYW5URDByRE95V1NmNmpSYThMUmh3REpjenlnMUMwcVdhRzJhR04xdEZ3VHFzSjN6bnJlMy00Y2Rkd2pGWHM0elAtdzRXYkU?oc=5",
+        "date": "2026-12-14"
       }
     ],
     "반도체": [
       {
-        "title": "中 때리다 '날벼락' 맞을 판…'반도체 규제' 후폭풍에 초비상 [박신영의 월가 아나토미]",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80eXIza25xSnAyaWpDbEg0Q2hDV2o4bzZwZkNLY211TWc2WWw5UExXOHUxdFNWV0V4UExxTDhlTjE5djBMRElqU2ZEYmdoVlM1TUdNTkVXbnZPUQ?oc=5",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "시진핑에 올인한 트럼프‥4번째 회담 후 中, \"반도체 더 판다고 해\"",
-        "source": "MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0VEdaMnNzSktia2loNWpOTkhGTnBQZDJVZnFMMmdMN0lhY2tNcVJWZjBfYkxDWVhwNDhjU0lUaVBFWEZFcGF3NldKcUIxUHY5QzJ3ek5pbHpuVDMyU05DWU4xZWZpMkpKME9QMTMxWXNfSTFLeTNkVGpR?oc=5",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "미중 정상, 반도체 협력 합의…트럼프 \"수출 확대 용의\"(종합)",
-        "source": "뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xMTlzR2VMcTREbk9ob1hpNjJIdFdnYkp0M1gzVFlqdkxTWHNtYTVROFBWNnhKM0lOd1M3NE0xbWkzZGNvMFNDTVEzZ2RmWUl4cHllQkh0clNGc2lWeVE?oc=5",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "트럼프 \"中에 반도체 수출 확대… 대만 지도자 언행 지지 안한다\"",
-        "source": "조선일보",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaTJKMGVPWERwMWoyTUZfNl9BQk1fNTd4ck9CTUtVZlowaWhEcmR0SWtoQ3RJdXhKSWVVZHBLU1RyNm03RW0ySk54UC1sQW11d1JvVDVFY3VVSDhETDFTWGt3VlhuUmhEdF9GRXlsMHhaQTdsYnJyUHNHSXU1SHprQ2FiV3RPclhHQi1SamJjWVlydGZLRGdfSm5ta1phQQ?oc=5",
+        "title": "삼성전자, 美 반도체 투자 181조원으로 확대…공장 3곳 추가 건설",
+        "source": "머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YRk1LWmlLbVFuM2NwSExTaUZnUTJQN2xMVHpvN0xjYkF6Y0xLWHctamJMNnN1bFA2bWtYUC1NX0lvZTVzdXhFMzl6eWZoMTZZNnhDUHBnc3JpTF8xUjlxYWYtQ1lzXzEySUw2R9IBckFVX3lxTFA5YXlzTkdkX0h2eTRCaGRwSzNJNFM0NVZCVzJHcGU1dXBSYmRidkVBZnBldjFHdDJaZ2JZcFFlMDI2Z3dwUTNSVk84QUs4aDF2RUxMU0xzY1pEdHhQVWp0NDJDVDVzUXFOX0hONmo2MnhfQQ?oc=5",
         "date": "2026-12-17"
       },
       {
-        "title": "中, '반간첩법 위반 혐의' 韓반도체기술자에 징역 8년 선고",
-        "source": "연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwcWRPTGdEWTQ0M0dvUzA2YWc4d0VKS19IcVR6VGZvNFJUemNTWlM0TXVvd00zYnV2NWVPTXN6LUxWc1BEWTNRRTY1VHBuR21GZ05oNUNJdVZUaHPSAWBBVV95cUxPNDFFYWRycDRuZHFfMGdhZXJYT2swMG42WXRzaXB3aWFHVmFSRGg3V1ZESnd3Ymw5clRubGxCVTM0dGx3WEFHMGZVOTZYSDRGbEZpWlV0b01XdUtnVmMyVHQ?oc=5",
+        "title": "삼성전자, 美 180조원 베팅…반도체 생산부터 패키징까지",
+        "source": "아이뉴스24",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HUVJaRlFtcl9EVVhUU0h6Nzh5Y3Q3LVplanpvOEZoY3lHSUdNRHdnNThKSEJ3U21QRlRqTExGVS1zemxCSlAtT1YxOA?oc=5",
         "date": "2026-12-17"
       },
       {
-        "title": "반도체 기술 유출 알린 한국인, 中서 징역 8년",
+        "title": "TSMC, 226억달러 규모 美 반도체 생산시설 투자…주가 5%↑",
+        "source": "마켓인",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdEhHWlpiZEU4Z3ktXzRRa055Q1BzdE1seTNxd0VzcU9ZUlE0amowd2FzR1E5TFNNbjVCWFBMNzJ4cGZ0Wl9RNjZJMjRwUlYydzN4NDNQSXNXZW5KWnpsU0lNX296eU9NcFJwVzlzeVp3LUU?oc=5",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "美, 中 반도체 기술 추격 ‘우회로’까지 막는다",
         "source": "조선일보",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMS1HekdqYjI5aEprRnluOTBHM0xjeENpcF84ZmtSZ2w0dVNYWVRVOTNxRklnWU0xeXFhMnZWeTNjVTFlcC0wQjBZSzdOYW5SazdUMEtWd296U3FOOHRWQTBfOWRzcVBBMWZobXpGNG14OFdvelpGQ2tsSDFBd3UtNkRpc285NDdySHVtaE1iWEJzZ3VsR0tSN082MWVuQQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2hJeHBmaFdnNlJHeFJFbUx2SVljbkR1ek9lZGFvc2xGeFFiRUtHeURpbUFfVUdiNkdja3J5d3I3NlVEakQwaHQxOXdaWm1hOEFPQkFnRE1ZSGVUNVdFRUlpaWVGX2NVVEtpUzRmSDFZS2dkN1RGcnhMZHZNdE5wN1NyZw?oc=5",
         "date": "2026-12-16"
+      },
+      {
+        "title": "KAIST, 반도체 미세 회로 결함 찾는 극자외선 고출력 기술 개발",
+        "source": "사이언스타임즈",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcnAxZFBQWnJFWmR4YWV4Vk1rU1g1U3lFTndxMThtSkZobldodER1OEVpSTdIRVUwU3RkanR4aFB1S1VqeXBHVVBGZTVNZWJDR3M2dTJrMlJqNzRRZXZmU2RKOFlSdml6WEVHLUhOMGlEVEQtajVZRGxmUmxVNkx1dnRKRTRBYmR1aW90a3JPUQ?oc=5",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "대만, 日과 경제협정…반도체로 외교 고립 뚫는다",
+        "source": "마켓인",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNDlraW95OURIUy00TkRSQ01LRDdZQTM2NjdnZUhhRExaaURid0RKSDExZ2ZCSVktM1I2bUU1RHEwQ3NlZktTc1JpQ2dCVEhnWlBzMEdpZjAxS2FsV09PWFQ0WmhLYmljZ01lOGsyZks3czA?oc=5",
+        "date": "2026-12-17"
       }
     ],
     "AI": [
       {
-        "title": "2027년 대학 인공지능(AI) 기본교육과정 개발 지원사업 공고 안내",
+        "title": "소방청, 2030년까지 '소방 인공지능(AI) 대전환' 추진… 현장은 더 안전하게, 행정은 더 효율적으로",
         "source": "서울Pn",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jU1dJWE5yN2lfcGxOMl9ZX0Y1UkxTajU5Rm1SUzdrRmJBNGdvLWlJRS1GSWhJMHFyYlJtb3ZYUXg0WW5VU3NfVmQyWFB6M2toQTFDcFhVSG5LelhpVTJiQkRn?oc=5",
-        "date": "2026-12-16"
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Xb0kxVjAtaW1od210bFBhbTd3TUo0cWRfQ3hkbXJkVTlmajFBa3NyVkl6RVpNYl8zd3ZscklSMGxQX0VqNkFldVdKMDNLMUdUMGIybXJiWVJPM09kdWpnZ0VR?oc=5",
+        "date": "2026-12-17"
       },
       {
         "title": "모두의 AI에 이어 네이버가 개인형 인공지능(AI) 에이전트 ‘버드’를 출시했습니다. AI 에이전트 경쟁이 본격화된 가운데 이용자의 선택을 받을 기업은 누가 될 지 주목됩니다.",
@@ -141,15 +141,15 @@
         "date": "2026-12-16"
       },
       {
-        "title": "李대통령 “모두의 AI 오늘 첫걸음…인공지능 강국 대한민국 이정표 될 것”",
-        "source": "매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FMlNhbzVHOWFnRGh4LUdMTXdxSGo2VnE0aWZrOWJXMzFlWFdnVU9oUW5lM2VFVmFjbTNZNUhGZHl3UUU0SG9pcHRwUl9WaHpsbVVDWjRn?oc=5",
-        "date": "2026-12-15"
-      },
-      {
         "title": "“공부 0시간”…AI 에이전트로 대학 학위증 딴 개발자의 고백",
         "source": "한겨레",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZck0xQ3FJS3hNZkRnOHRaODRWWjd1cXN4R3dxWlUzT3NCNFhnb2ZNeG9jOUZobkxZNlNva1pMaExhQkhhbWx3clBxbTdGTXZUTXJHQ1BRT2NFMDlMcWhUR25uQW5Ea0tBaUhPTEhMVQ?oc=5",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "AI 비서도 '부익부 빈익빈'…시험대 오른 AI 대중화",
+        "source": "지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zcnN4c2lhWWtsR05OMWZhOE5Nbi1CZzROUUllcy1WWVB2UGdpdjUzTm1zQWVuUDVjRS1CZ1IwcldENDk2SlhpU25lWmZKY19YRzRjeEVn?oc=5",
         "date": "2026-12-15"
       }
     ],
@@ -179,15 +179,15 @@
         "date": "2026-12-15"
       },
       {
-        "title": "원전 공론화에 발목 잡힌 12차 전기본…국가 전력 청사진도 안갯속",
-        "source": "전기신문",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fQmtsVTdXUmgwYm84WWVXLVZaNXVldklYNjNtWmlFQjFSd2prMVJDcGJvQnZZbGNMUVY4Mkp4eFdFQjlPLU92aWlPaTVGNi1vYjRUZlB6N19ZbEZfeHNCV1dZZ3JmcDNaSDRYadIBcEFVX3lxTFBrMHhlYzVRN0JkenJ2bFVSR2hYYWx4bnJ2SnBYbkdNMjhuNGt1N0NwbFNiUGViV2doLTJhVWw1LUpSQm1uSlV5Nm1pTVgwdDJURzBYRnJGM1hxSTVwNDhHNUd0WE5ITE5YVEpFVUFFX3M?oc=5",
-        "date": "2026-12-14"
-      },
-      {
         "title": "석탄발전 60기, 2040년까지 모두 폐지…전력수급 맞춰 단계적 전환",
         "source": "대한민국 정책브리핑",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyTWtadEhMcWxGaE11Wkd0YmVyaXR0ai1FYTBIb1EzTm1WTmVyYVNoWW4wR3ZKUnVpXzJmd3J2VHVBMXpvclhqSU00ZTM2QVZMM3A4ZkQwRmRZNlNRMXNlTkxjdmFfemZ5T0dVVQ?oc=5",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "[기고]대한민국 에너지 미래를 품은 전남광주, 발전공기업 통합 본사 최적지",
+        "source": "서울경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wMXNYUUJHd1RvRS05WlVRNjdNdDhMZXVrb0JoWW96Q29iWVBLWmN5dkV3RGF6djZFLTZMVFl6NjNIOWpxSlVuN09fYnQ2QkdsbHfSAVNBVV95cUxQMmxzRWtETGViU1JmaGpVSGNEY1pySDVNR0xNU2JEOHNlRUNULUc3QWQ4a0R4SDdwanVpcTJ6N28xTU5qbVJSRjFjbDVITHdzckdzUQ?oc=5",
         "date": "2026-12-16"
       }
     ],
@@ -205,36 +205,54 @@
         "date": "2026-12-16"
       },
       {
-        "title": "[속보] 코스피, 2.53% 내린 4883.31 개장",
-        "source": "스트레이트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kRFFZUHdWQXZxMVE2WUFCZ2FPX1MyNE16Z2MwdjY4SFRVYW1CaDlBUnRxWHIwLVdsamNpdFZCQ3VGckJJRnpzOUVvbjc4bkhtSlF5aC1JV0xmeE51YWlRb0lXem9nZWhXNzN5VmdOdUFpNk3SAXdBVV95cUxQMjd1T283WGhvN2dxdGRvNnpacTdYVGtqM1l6WmhkRFNkcVI4MzYtWWdfUHlzVWw1YW1ObkQ5Yk9tbFJQRmVQWHRxUnpPVDVGTlh0TVIzc2lrRlhFUkVfdWRrWXdRR1FEVlBKWVFWY1Fwd0NMTVJodw?oc=5",
-        "date": "2026-12-16"
-      },
-      {
         "title": "[단독] 하루 1200번 울리는 증시 경보…금융위, 거래소에 VI 개선책 요구",
         "source": "서울경제",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLXZFSU9mNXR5ZU5MV1d3b0Z5ZE9KTnlieHlKNmNqWklXSlRWZHdSZ2x0RURvTEc0UkFyWGY5UTJ2QXI1SWJJT2ZoYUw2R2FDYnfSAVNBVV95cUxOSU5tdGVlVmwxQ3pCb2VHeWtTaE1qSDl4dW42UGtkajhYVU56NDdMOThRUGY4RWZJVlZ6R3ZiN3RJNk5McC1QTkFSbXQ5NWk4V1Raaw?oc=5",
         "date": "2026-12-16"
       },
       {
-        "title": "AI 다음은 금융·소비재… \"日증시 내년 8만선 넘을 것\"",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxc0lwOTlzZW9KMTB1b0ptSVhJQkMyUFYzZXlsbVd6TS0zUExYSkZrdi15N2diLTc5UjRDZG1pbTdySlZnY3Z0WWd6ZVZhS3JYcF9lYnFhOUtLdw?oc=5",
-        "date": "2026-12-14"
+        "title": "[속보] 코스피, 2.53% 내린 4883.31 개장",
+        "source": "스트레이트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kRFFZUHdWQXZxMVE2WUFCZ2FPX1MyNE16Z2MwdjY4SFRVYW1CaDlBUnRxWHIwLVdsamNpdFZCQ3VGckJJRnpzOUVvbjc4bkhtSlF5aC1JV0xmeE51YWlRb0lXem9nZWhXNzN5VmdOdUFpNk3SAXdBVV95cUxQMjd1T283WGhvN2dxdGRvNnpacTdYVGtqM1l6WmhkRFNkcVI4MzYtWWdfUHlzVWw1YW1ObkQ5Yk9tbFJQRmVQWHRxUnpPVDVGTlh0TVIzc2lrRlhFUkVfdWRrWXdRR1FEVlBKWVFWY1Fwd0NMTVJodw?oc=5",
+        "date": "2026-12-16"
       },
       {
-        "title": "“증시 아예 박살나야”…금융위기 때도 없었던 연말 약세장 오나 [머니+]",
-        "source": "에너지경제신문",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84TW5JRUhUaXZWa0poZWdNVDJTTXhaa3pvd3V1VnF1Uld5SUJBSkg1eDRhNl9MNUhfRDRTaEVhQklSU2NVZW9iLS03VjFCWVZQRUFMUDFmcVY5aVU?oc=5",
-        "date": "2026-12-14"
+        "title": "반도체 반등에 뉴욕증시 모처럼 웃었다…나스닥 1.48%↑",
+        "source": "뉴시안",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XNXJkYXpxeURnMk1vUF9HY0ttTjZ4dGMtZ09XR3U1TWJvcHB4dmdrbGdVaVp6VkNhaGM2bzZNTkpMdkNKMnYxbzFZUm5fRzBLT1BTcF9GaW94djBBd2lFNXdyZ2RZLXIzd2FVMQ?oc=5",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "[2026 금융 결산①] '9000피' 봄은 짧았다…증권·운용·생보 덮친 한파",
+        "source": "뉴스포스트",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aQnlzLWF4QkNkR2dKUnpJUGl4MEFpX0pwbmc2dDV6ODNEX25lM0JKSVprTTVmWEFaN3lyYmY1aDkyMWZ6UjI4bzU0eHJFTVZDYjFVVU9JTGNfOFkzSjNtNjk1NnFTYWFJZFE?oc=5",
+        "date": "2026-12-16"
       }
     ],
     "헬스케어": [
+      {
+        "title": "달라진 개미 눈높이…제약바이오 주주정책도 진화한다",
+        "source": "데일리팜",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1aEd3X2J2V1pzSFNLUFJuNGF2Skc1TzRvZWtkaFlnekdSVHFic0VhaHRqWmd4RFRSWjY3OGsxWmxyS0V6NUxMMDVUWlFzSmNCbU42UE1n?oc=5",
+        "date": "2026-12-15"
+      },
       {
         "title": "JP모건헬스케어 한달앞…K바이오 \"기회의 땅으로\"",
         "source": "뉴시스",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfMFlsUUFqdllWN1FlWFRPNXRWSGM3Y0sxNENDN3FIU2NqaHNBMVRhM0VuOGxGUUxCRlU3eTg4VXN5b0JYVkxqRkMxYkFWWXVNV2VjWnlIbUk4MzFlY2tjRdIBeEFVX3lxTE5VZFh1dGd0cVplUHVrS1hZY1RMeVZVdGhZQVAzVTVjeDRzVVE2WmpfazR0d2tpNHFsWXV1dF84V21FVXU1dzk0N0c5MTJKTUdMbmJLajIybUs0S1pqZjF5akRlalRIdThHNEtqTzROUmNIYVFMZV9tWg?oc=5",
         "date": "2026-12-16"
+      },
+      {
+        "title": "바이오가 미래 먹거리…로펌들, 복지부·식약처 출신 모시기 경쟁",
+        "source": "이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2FTMlNwMTVqZ1E5ZFRoWmNwVjJyNll3NG5rT0Eya210RUhZRXFvNjBwQ3BFb2NrZmdmMkR1emh4ZXNLb1ZuaU52SDNTSFk1MU1iSkVzMmIzSmw1ZGd5VlJySnlRenhvbGxGMkZEd2pxNVM5eExTR0Vxc19XM3hPbw?oc=5",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "오픈AI·MSAI 대표 출격, 내달 JP모건헬스케어 달군다",
+        "source": "히트뉴스",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jV2kxdWdmb0YtS3VkNDZuc25jTkFSUUJEWlowVS03clhPZ1BqejNaaFpUSGgwLWc1SjMzYmx0TnQ1ZGJuUkR3THdxYk1ROU1hZ0cxamdmUnplcWRLVUI5WThwLU5zRW5uZ2gw?oc=5",
+        "date": "2026-12-12"
       },
       {
         "title": "지아이이노베이션, JP모간 헬스케어 콘퍼런스 공식 초청…기술수출 논의",
@@ -243,28 +261,10 @@
         "date": "2026-12-16"
       },
       {
-        "title": "제약바이오 파고드는 AI…JPM에 오픈AI·구글 빅테크 총출동",
-        "source": "데일리팜",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWmJuRjQ0QjB0R2VrTmd2ZTJZLTJFVWlyb3pUaVRrenZqcDMxSzhLZG5waUoxTXplRmRvOHJpR05nZWo5Zzc1b1hkM1ZucjBtYkRCZml3?oc=5",
-        "date": "2026-12-14"
-      },
-      {
-        "title": "[애보트] 폐경기 여성 10명 중 7명 “건강관리 출발점”…실제 준비는 15%뿐",
-        "source": "뉴스더보이스헬스케어",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96cDlIN3EtaHlHZktSS0RyY1pfWnJIR0FwSlZWbGZ6OTZTOXZJbEFPUUFEaTJaYTBkWHg0U1o3dGhwcmNtRldMZFRPTFJGUGVHS090ckktZUdJcW9TWkV4SEtvVkhqTTA2NzZNQkNwbw?oc=5",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "지아이이노베이션, ‘JP모건 헬스케어 콘퍼런스’ 공식 초청…글로벌 기술수출 성과 창출 본격화",
-        "source": "약업닷컴",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ROFBramRtT094dm9fek1TdFVxSkg3T1FZcWt6bkNxWXNIa1dSMGsxYlhndHRnelRiV25GRTJ2OTgybkRoOWt5TzFvMXVwME1BVEFaaGRYX1JjREpXejd6NGl2OVBSWldxdHZuWGNDUTR4b1pOclRz?oc=5",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "식약처, 영유아 RSV 예방 항체의약품 개발 안내서 제정",
-        "source": "고령자주택신문",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xWFNVYlhaek5OdnhwVXlnQm92cnFFRDhBOGtEUUZsSnRDMWZsNWNWNDRkenlOQTUxUllESHFpWEY5N2ZIVWg5ajdhUThlcW1tWUFMMGpxWVBzYmJ2VE52dF9UWl85S2ZNNWxRSXRVQWtDZw?oc=5",
-        "date": "2026-12-16"
+        "title": "[기업 이모저모] 제약바이오 넘보는 빅테크",
+        "source": "KB Think",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RbWhOUjdYUkE3VHZ4ZXRUWlZYbVdHVWt0TjFQZmtZTTdHSzQ0UmpfcDloOHdNb3REekZGVm85Qlp4OTdSYm9tWG52VkdyblZhQTVTYlhIV1JmdFNjS1N3QXRHZldHYXhSOWxNU1dYN0N1dw?oc=5",
+        "date": "2026-12-15"
       }
     ],
     "부동산": [
@@ -299,10 +299,10 @@
         "date": "2026-11-03"
       },
       {
-        "title": "베트남 아파트 매수한 외국인 중 절반은 ‘한국인’",
-        "source": "인사이드비나",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Jdjk3N2NIaWdtdEtqc05mWHZFUkVteXJwMXFRV0FwNFByMHpLWXQ0Ujk3YVlKSzdjOXdmR213MVFlay1oUFNUbjZyQjRBaUpzOURPTTVvaS05TzhhUi0yX3VLQzlweXcxZEozbA?oc=5",
-        "date": "2026-11-23"
+        "title": "연말 아파트 분양 10가구 중 4가구는 경기도",
+        "source": "www.ebn.co.kr",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PbDVyWURzYjRkdGVwamlnM1lId25xTHE3cTYtYnJDYkU4SzhGaE41cVdBX3hSR19OTU1WQmREX1UtcTJnSDhzb1FRMHFKSjdHV29xejU2OUlKVElQTWQ4dldZdHlJS1h2?oc=5",
+        "date": "2026-11-26"
       }
     ],
     "코인·가상자산": [
@@ -325,15 +325,15 @@
         "date": "2026-12-16"
       },
       {
+        "title": "비트코인, 4만달러선 위협…관련주 하락 지속",
+        "source": "마켓인",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QemlhWWhUTXRGQURVdUZCSEFTLXc4NENtUDdsMFpnVmk2LVZPWFhIOHJwMUtrQVAtcXZGV0c3NWNyeGJxUE1WXzN3dHpWNWgxNUl5eE0xTDZaZF9oTUJiYkZucnFkZml0VU5fUGs1RDhPQlE?oc=5",
+        "date": "2026-12-17"
+      },
+      {
         "title": "디지털자산 연일 약세...비트코인 4만4000달러에 스트래티지도 ‘판단 착오’ 인정",
         "source": "Chosunbiz",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeU5tRklkM1F2X3BubnhIaGdFaUF3M1JWelFoQUtBTUZQdkNwUGxNcTRmTXFyaF93bktENm0xLW5IaWp0c1VFUDBBYjJjaGtVM0dBR19BMjFncmxHbzdYWi1oOWY1UGRNRGpzTi1mcTN0U3oyRF9fdFJfMDcyYXF1bNIBlAFBVV95cUxQbDBrYnBVS0p6VjdWYlVhcFdpTlZQd3E0al9oZk92ZVZmNWM4d3dTY3Vtd3hSWFczTmdaZlFzWTlJYjUtZFB4Y1dOQ3pSeWZoQlJMWUhNbTZWVXB4MXE5WkxVNnZja1ZQYUF5TjlJdmI3ZVJMRjVZVlk5UnZIeVVOSXBBLUdZTTRHSVBZaS03TGRlUVpy?oc=5",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "美 긴축·보안 우려 겹친 비트코인…3만6000弗대 추락 경고",
-        "source": "매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zWXRvaXBBQ25ZR2lQeElzeGtpbFhoeHQ5eTk1VkdwSzRDcTE2N012Rm55c2xDZjNUU09yajVUb1JkTHlXUjNHUnVsSVhVMEZEQS1kRw?oc=5",
         "date": "2026-12-16"
       },
       {
@@ -363,16 +363,16 @@
         "date": "2026-12-15"
       },
       {
-        "title": "미·중, 600억달러 관세 인하 협상 재가동…세계 무역질서 다시 시험대",
-        "source": "지이코노미",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zaXVyaTAzYU0zYmRyZm44SDZaU0lhMmVFZndtVTktdk9INVBMTG1JRmRUUW9Jbmlka1ZjVldXQ2NPbXI2dTNrUjl1X0pyR0FCOFZqbTd3aHBhS3NCNnRsYjl0Z2Y?oc=5",
-        "date": "2026-11-16"
-      },
-      {
         "title": "“트럼프가 흔든 세계경제”…자유무역의 종말과 각자도생, 한국의 생존 전략은 [머니카운터]",
         "source": "경인방송 뉴스",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaOElyOVNTVnU3MWlKLVkyWW80ZlBwWnNPX1ItcWI1aEJsLXpRVHlLRGF3c2FrandDbV84WGt1ckdYRzZNVEkwMDBuYVFZMWZUXzQ4VFEzbTQ3YkZITHpZSi03QXHSAWhBVV95cUxOVUh5WkxJeEVycW9YZXBCY245VlVONnNuUjR5cE55SU5jTDdFdm53SnFMLXhYQ2Q0WDR6WFkxR1NmT0pFYkdXdTR6TkN1VGlnazk4WDZIWlpvZXpYQl9tRU1SOGR6cDFYRw?oc=5",
         "date": "2026-10-18"
+      },
+      {
+        "title": "미·중, 600억달러 관세 인하 협상 재가동…세계 무역질서 다시 시험대",
+        "source": "지이코노미",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zaXVyaTAzYU0zYmRyZm44SDZaU0lhMmVFZndtVTktdk9INVBMTG1JRmRUUW9Jbmlka1ZjVldXQ2NPbXI2dTNrUjl1X0pyR0FCOFZqbTd3aHBhS3NCNnRsYjl0Z2Y?oc=5",
+        "date": "2026-11-16"
       },
       {
         "title": "337호 세계경제) AI·관세·전쟁·에너지…2027 세계경제를 흔들 4대 변수",
@@ -389,15 +389,21 @@
         "date": "2026-12-16"
       },
       {
+        "title": "[뉴욕채권] 베어 스팁…美 소비 호조·기술주 강세에 플래트닝 되돌림",
+        "source": "KB Think",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMVHUzN05oMUhvZlNHck9wbzJrREt1NlRpamFsa0RSYTU3RDBWaWJRZFlOMkdvcmlSblVjRWdCSTZqM200dVZRTk43OTZQcU1PT20wcERfUl85VEVYTjJUU25kdHhrTkJFYThlTlF5bWxDUQ?oc=5",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "왜 지금 우리는 국채 금리를 봐야 할까?",
+        "source": "네이버페이 머니스토리",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tV1FxalFIbjlwU1Z4Szczb0Z3V3ozYU5jNzhSbnBucXByUDRxdUJuWE9xd3RuaGdwaUNjR3p4U3hxeEF0YUZLempnNUgzVEM4RWc?oc=5",
+        "date": "2026-12-14"
+      },
+      {
         "title": "국고채 금리, 증시 약세에 하락…3년물 최종금리 컨센 3.5% 하회",
         "source": "매일경제 마켓",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1Q05HNVFYUlgyd0pqUjF0UU9YYzYzZVJqU1lTSXRTanl5c3JUS2RnNjFqbmpERTBYS2o4TEpmMHFSX1NpME5ueHB4cUJiWC1ieHc?oc=5",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "6년 손실 끝나나…'5% 美국채'에 월가 돈 몰린다",
-        "source": "이데일리",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVBsSjZQUmF3N3g0cmFCY3hicksxYUNVWk1QZDJhODBhUE9KdUZhZnlDVTA5ei1zTnZONy1kT1NvNG9HejdGUUYzbzl6QVJ5ODhmUGJFcU5rSEdMNnNhS0VVM283S1ZEeXJDc1N2Q0t5QkVJeXI2dmRLaFB3N2R4cw?oc=5",
         "date": "2026-12-16"
       },
       {
@@ -407,16 +413,10 @@
         "date": "2026-12-16"
       },
       {
-        "title": "채권시장 강세…국고채 3년물 금리 연 3.531% 마감",
-        "source": "nbn 시사경제",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81WHNVQkdqcXNZUzVfTUlKejNnQ19UQUwycjdsU2h1M0FHVEdOTXF5OThxbEp5LUVsZ19yaVRyU2g0OGpRTWxVMjUxMWY3RzFDc3JaRnpqeGdoY3B0S1doWllMRWFFN1ZRZ0E?oc=5",
+        "title": "6년 손실 끝나나…'5% 美국채'에 월가 돈 몰린다",
+        "source": "이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVBsSjZQUmF3N3g0cmFCY3hicksxYUNVWk1QZDJhODBhUE9KdUZhZnlDVTA5ei1zTnZONy1kT1NvNG9HejdGUUYzbzl6QVJ5ODhmUGJFcU5rSEdMNnNhS0VVM283S1ZEeXJDc1N2Q0t5QkVJeXI2dmRLaFB3N2R4cw?oc=5",
         "date": "2026-12-16"
-      },
-      {
-        "title": "왜 지금 우리는 국채 금리를 봐야 할까?",
-        "source": "네이버페이 머니스토리",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tV1FxalFIbjlwU1Z4Szczb0Z3V3ozYU5jNzhSbnBucXByUDRxdUJuWE9xd3RuaGdwaUNjR3p4U3hxeEF0YUZLempnNUgzVEM4RWc?oc=5",
-        "date": "2026-12-14"
       }
     ],
     "고용·노동": [
@@ -430,7 +430,13 @@
         "title": "실업률 2%인데 청년 고용은 왜 악화할까…10월 고용의 엇갈린 신호",
         "source": ":: 위즈경제 ::",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OSmJnaW1PQnpPenBTZ01VMU50R0hnRmRRNnBJUmRHbXlrdndNejRqQXV6OWNSUWNwNEhoamh3dkhocXlkMG5KY1FWM2p2X2xMeDV1OA?oc=5",
-        "date": "2026-12-15"
+        "date": "2026-12-14"
+      },
+      {
+        "title": "취업자·고용률 감소, 노동시장 위축",
+        "source": "전주일보",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTmhHdkhjNVZpYXhfX3RNdDJHR2NJQWdBWXpWQWRDZzluSjVRRzc5ZklVano0YWNPZDVwX3NBRV9xaGc2WGE1RjBtR0RqbDJMek80WUFSc0I5UkEtcjZOZ0c4ZUc0RXgwelhF?oc=5",
+        "date": "2026-12-16"
       },
       {
         "title": "전남광주 11월 고용률↑·실업률↓…취업자 1.1만명 증가",
@@ -449,12 +455,6 @@
         "source": "미디어제주",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LU3Q3S0ZFTlpQT1RveF9wLUEwdXlFM0tsWDBiNWZNYWVyd2tUeTNwS2ExelFnbEljaFBDTHIwamJLck9ka0xCYTRBVmVYMnNwaGZHcE5aenkyV25ubk9NMHBEZkUxVGcxdmNWQ9IBcEFVX3lxTE5uNjNMTTJlYUI4Z1lMQmtHNXdqbzZFVVZsMjNkX19rZ3ZIZWd2NElJYjByb3MtOTZvVFhBTnk1Z2JneXBNZk1KdW9GVWRQYVVXS0RlcGxidUpiQ0oxM0Q5djlITnJyTk1EdVUtX1N4Wkk?oc=5",
         "date": "2026-11-11"
-      },
-      {
-        "title": "전체 취업자 10만8천명 늘었지만…청년 취업자 45개월째 감소(종합2보)",
-        "source": "연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xQWRUZXpjTkRyV1hpQXFEYWo0WnFOclUwaW9wdXdTb3Y2NkdKUUxpM3lxMWdMZ1U5Tmp2TlI2QUxyeUJTQ1NmdlhLQUx4Z2stNGFuZVVsbGJLemvSAWBBVV95cUxOTTIxOXJ4aGwyR3VxNUxqa01TdG4xb3lrZ1ZrWV9XUlNTa0tLTy1LWUp6OWJMNWNiclNEWWRpamhDY2Zra1h4bjFoc1RuZXBraXZ1NW1DSngzN0FnY0dpNnk?oc=5",
-        "date": "2026-08-12"
       }
     ],
     "재테크": [
@@ -463,12 +463,6 @@
         "source": "울산일보",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NTVdMdG1rWlo4SlB3T29Oc0xDaHZ2U1JZcWU0cW1ReExSUjJrYjVyR25Ha21kVHFCLWJ1R1p1aTUtd2J2RWV0NWljNTM5R01hb2xiaXZJQ0RNYXhjM3RQbERWYlg5UzBkMmJSSTh3?oc=5",
         "date": "2026-12-15"
-      },
-      {
-        "title": "하나증권, ‘글로벌 자산관리 세미나’ 성료",
-        "source": "CNB뉴스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiTjdoMVBTdmlQYUN4Rk9iRGRKMTM4WFBtRlA0Mmp0S21zdzNvYlFFQk8tWVNKWWprWVFNRmpWRkdEMHF5SmE1X19hbUJDYWt2Y2loWXZsS1FLOGVXbjR2NzBOX2l4S043X1ow?oc=5",
-        "date": "2026-11-24"
       },
       {
         "title": "주식·세무·부동산 등 재테크 각 분야 ‘소문난 고수’ 19명 출동",
@@ -483,15 +477,21 @@
         "date": "2026-11-16"
       },
       {
+        "title": "월급쟁이부자들, 금융자산 투자 교육 신설…‘종잣돈 불리기 기초반’ 모집",
+        "source": "스타트업엔(StartupN)",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56NTNXakVtcW9nQ2RZSXNDLVRRdjMtbDZkNmlwZlBNRVBtNlZId0lPa25QT0hTNkJNTTNYOFdUdms4U1F4OFBtdHRZME5rQ3hGeTlnYzc3b0YySG1xTWVFblVPcDFRcGhn0gFsQVVfeXFMT09PSXBvQjJKNXUtX2JwanhoZlBkRlFnVDJYVUJSdXBFTW9TMTAwSFBhLUt4ZUpOSFNUcEgyVDNndDBJaWZ4a0g3dmw2RXRxRmtVVGZQZWFQSmctd2V6dFM3elNCUlJrUVdYZTRK?oc=5",
+        "date": "2026-11-26"
+      },
+      {
         "title": "7만 재테크 크리에이터는 어떻게 돈을 굴리고 있을까?",
         "source": "네이버페이 머니스토리",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqVnRYcDI2M1l4eUJNVnpqV3ZJTTZ3YmFFd0FjUUtBeEgxb2VUTTdCd2ZnOE1INml3TXhEaVAyVmpGMVZiSTZLVlpwcTR1dTF2clE?oc=5",
         "date": "2026-08-21"
       },
       {
-        "title": "월급쟁이부자들, 금융자산 투자 교육 신설…‘종잣돈 불리기 기초반’ 모집",
-        "source": "스타트업엔(StartupN)",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56NTNXakVtcW9nQ2RZSXNDLVRRdjMtbDZkNmlwZlBNRVBtNlZId0lPa25QT0hTNkJNTTNYOFdUdms4U1F4OFBtdHRZME5rQ3hGeTlnYzc3b0YySG1xTWVFblVPcDFRcGhn0gFsQVVfeXFMT09PSXBvQjJKNXUtX2JwanhoZlBkRlFnVDJYVUJSdXBFTW9TMTAwSFBhLUt4ZUpOSFNUcEgyVDNndDBJaWZ4a0g3dmw2RXRxRmtVVGZQZWFQSmctd2V6dFM3elNCUlJrUVdYZTRK?oc=5",
+        "title": "월급쟁이부자들, 금융자산 투자 과정 ‘종잣돈 불리기 기초반’ 신설",
+        "source": "피앤피뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EQXFqRGlxVDFCeXZqM1NHbGxEVmg3SVhwb3Zmb1BhYmNGZ0ZVcDJtamRSR1lXUzNGOTMyUE9ZRFVfX2tQU0NlMWNvY3FTUUsxNDlxV1R3N0NfRHVTVnc?oc=5",
         "date": "2026-11-26"
       }
     ],
@@ -527,10 +527,10 @@
         "date": "2025-04-09"
       },
       {
-        "title": "생글생글, 경제지능·문해력 넓히는 논술 신문",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yWHpXXzhSQkgxaFZ1cldGSGhKSUx2QkZYYVpYcGpPY0dialpwNEM1RklLd3UwclF3a0NuUzJ1RFJ0M1JpS1VkNHNSUzU2SF9EU01KNjBSTU94dw?oc=5",
-        "date": "2024-11-10"
+        "title": "홍선표 기자의 써먹는 경제상식이 책으로 나왔습니다",
+        "source": "브런치",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBRaDkyamthMDZLV0hENDZOd1FWdEZlTG05OWM3eGFoamh0S0ZCTXhQN28wcGJ3UnN3dDBxa3FaV1lIeWhROVZld05n?oc=5",
+        "date": "2019-04-11"
       }
     ]
   }
