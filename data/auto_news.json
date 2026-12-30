@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-31T02:35+09:00",
+  "updatedAt": "2026-12-31T07:58+09:00",
   "posts": [
     {
-      "id": "auto-반도체-1429222778",
+      "id": "auto-환율-6759417451",
+      "title": "새해 첫 은행 고시 환율, 올해 마지막 날 '5분'에 달렸다",
+      "source": "마켓인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xNUs0TnNPbmdpenhacVlmNHJ4ZGE4ZkM0ZEI4S2ZvRXNuUUZLT3ZfRGhvY1lUUWxtMXlIUTdSR2x3djNNclZSb3ZoeVJGcUw0eXRuMmRCNzRBTVhvUGo2dU5IdkV6OVN3OE1tYjhlZUowdU0?oc=5",
+      "category": "환율",
+      "level": "기본",
+      "impact": "환율이 오르면 해외직구·여행 경비와 수입 물가가 같이 올라가요.",
+      "date": "2026-12-31",
+      "summary": "원/달러 등 환율 변동과 배경을 다루는 뉴스예요. 수출입·물가와 밀접해요.\n💡 환율이 오르면 해외직구·여행 경비와 수입 물가가 같이 올라가요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
+      "auto": true
+    },
+    {
+      "id": "auto-반도체-8946318270",
       "title": "[경제 PICK] 엔비디아 턱밑까지 따라온 구글…삼성전자·SK하이닉스에 새로운 HBM 특수 오나",
       "source": "데일리25",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzLUFzdTQwNWNienN2M0lZTUU5RlEwNmFTRnltMFpseHRuUWs1dUZzelFsVmRQSjJOY1ZfSG1mSVJZZkw4dm1mY1Zsdmt2emdxczZqbTF4Z1labkp2bTRFcHp0endmaGVfcWcySHVn?oc=5",
@@ -14,7 +26,19 @@
       "auto": true
     },
     {
-      "id": "auto-금리·통화정책-4525134820",
+      "id": "auto-코인·가상자산-2156200490",
+      "title": "이더리움 재단 \"AI로 암호 해독 속도 높였다\"…가상자산 지갑 보안 새 변수",
+      "source": "블루밍비트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TbU9aT1gyd0d3cG9FRkcwLWtGcDhyQXVvZlRzN2xtSlNvck5ScWhGZXg0Sk83NC1IajJSU1N0QWxBQWF4R0VxcklDRmp3enJt?oc=5",
+      "category": "코인·가상자산",
+      "level": "기본",
+      "impact": "변동성이 커요 — 투자한다면 감당 가능한 범위인지 꼭 확인하세요.",
+      "date": "2026-12-31",
+      "summary": "비트코인 등 디지털 자산 시세와 이슈를 다루는 뉴스예요.\n💡 변동성이 커요 — 투자한다면 감당 가능한 범위인지 꼭 확인하세요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
+      "auto": true
+    },
+    {
+      "id": "auto-금리·통화정책-3736049037",
       "title": "\"미 연준 1분기 추가 긴축·AI 투자 질주\"⋯통화정책·성장 시험대 선 韓",
       "source": "이투데이",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwWWJtTmtUREZucEhLekRMc19BSFpWR0pXV0JibkxSNnZhSkhVOTdXMDVhS2U5REF3alRmRTF1Qkh0VXJybUtqSzZiUF9DelpWNDB1RA?oc=5",
@@ -26,7 +50,7 @@
       "auto": true
     },
     {
-      "id": "auto-증시-7262336134",
+      "id": "auto-증시-758953306",
       "title": "[마감시황] 코스피, 올해 마지막 거래일 1.16% 하락 마감…코스닥은 2.27% 상승",
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nM3BiU2NOM3RZSDJsSGFmRUs5TElHb2NPT2JDaWJjQTFaRlJQUHJJZ3ExX3B1aUlFdjlUaFhWSm5IcHhxczBtSVlEVjdLRGVzbnFlTW1NZ19YWWw5?oc=5",
@@ -38,7 +62,7 @@
       "auto": true
     },
     {
-      "id": "auto-증시-2108613557",
+      "id": "auto-증시-9764419357",
       "title": "코스피 올해 22.9% 상승·코스닥 15.8% 하락…증시 양극화",
       "source": "코리아리포트",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdEpIcms1bm1VUG95OWlLaC1HTUJDV1czaWZ1QWJYR3hJZHJVTm9MU0FhNElDbUpYOGc3OEtHR3hmenFTcEp2a2ZIWWIyX1RKQzdmYWRSYmVqazZMSUNES01JaWljVjZXZ0xXZHpNenE?oc=5",
@@ -50,7 +74,7 @@
       "auto": true
     },
     {
-      "id": "auto-환율-6659236700",
+      "id": "auto-환율-1621133429",
       "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5",
@@ -62,31 +86,7 @@
       "auto": true
     },
     {
-      "id": "auto-환율-4220679466",
-      "title": "원·달러 환율, 2.7원 오른 1333원",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmdNemFIc3l0YmFIbTJ0TVY3R1JvWm12eHU4Z3kzMmdtNnk1QVBRZEZQMVJGdG9DRXZCSmpkRWg3dml3M1JPaTBvcEVRV1pZa244SXhXbUhOLXphTnBQbHRnQm9MNkF0ZkFlcHlWbk9ianYxYWJ3RlBuNk5ITFR6MkF1dnN3QdIBmgFBVV95cUxNMWtzdVN3NDVOdGF5eWZKZ0lVaF9tM1VzNnQyak9tN1YtaXNaMWF1cnVpZng4dlctNjJrMEQ5WmNqVl8teTJra29mMGJGNlRqRjFiNTZETzNnR0lKRXR3ODloWlg4NTVMNTlLVFMtZGZJZTFMVHBFQnNIQTJiQlpBeTZaendKTm9NTDVNcVV6Tnc1ZzZURzh1RklB?oc=5",
-      "category": "환율",
-      "level": "기본",
-      "impact": "환율이 오르면 해외직구·여행 경비와 수입 물가가 같이 올라가요.",
-      "date": "2026-12-30",
-      "summary": "원/달러 등 환율 변동과 배경을 다루는 뉴스예요. 수출입·물가와 밀접해요.\n💡 환율이 오르면 해외직구·여행 경비와 수입 물가가 같이 올라가요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
-      "auto": true
-    },
-    {
-      "id": "auto-반도체-2635944254",
-      "title": "삼성전자·SK하이닉스 내년 대박?…구글 AI칩 증산에 ‘HBM 새 특수’ 기대",
-      "source": "경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bHBlTWRUcGI5Y3dfeWh2OF9iTmJKc1VEN0RjX1FhV2RzM0M2WFZsVERtVXRKX3ZlaTJ4czZ3c2VlLW56aU1DZWUzTVZkNmR0WVNVOS11RDNwdw?oc=5",
-      "category": "반도체",
-      "level": "기본",
-      "impact": "한국 경제의 기둥 산업이라 수출·고용·증시 전반에 파급돼요.",
-      "date": "2026-12-30",
-      "summary": "AI·스마트폰의 핵심인 반도체 산업 소식이에요. 한국 수출의 큰 축이에요.\n💡 한국 경제의 기둥 산업이라 수출·고용·증시 전반에 파급돼요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
-      "auto": true
-    },
-    {
-      "id": "auto-AI·기술-4396978152",
+      "id": "auto-AI·기술-3262510361",
       "title": "메타 AI 수장 \"인간은 저능‥빅테크는 인류 골수 빨아먹을 것\"",
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DN2NGbVhhZGhBV2h0MGt2MFg5NmYwUE9xZjlKTjdFbm1GVklyWU04b3licVpqQ3F5eGF0MW43UFZMU2ZrVkJGeDVfdmNvRURVRDdEdzk5eE9TOFYwMzlOaTA1SDZyRjhONFIwS0x2YXBVUzJnanfSAXZBVV95cUxOcmpCTFZUejdfbHE3TExUV1Z0WEY0dzU1TGNoSUNnQ2JycmtEd3YxdFBKRWV6N1dFc1JMVW0tS3dVaTFGajRtd3p0TFlPUUNpVXFYSTRUNEFlbEpuUG1TREplOFdqTVRRVWVUTzBxT25XM3NSVnRB?oc=5",
@@ -98,10 +98,10 @@
       "auto": true
     },
     {
-      "id": "auto-AI·기술-8175394997",
-      "title": "[테크차이나] 중국 AI, 대학은 쓴 만큼 내고 빅테크는 미리 산다",
-      "source": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRcXRvRE1zMVJkM3IwMXk1bHFLb195ZDEtWmFySjRkQmNpMEtyNEVPM0RLWF9pMDdUQk1kb3BGTW1xWjdLT0RRTVhyZFlydw?oc=5",
+      "id": "auto-AI·기술-7727296553",
+      "title": "AI가 AI를 뚫었다…제미나이 코드 유출에 빅테크들 ‘비상’",
+      "source": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zTERialM0bXNVOHM4RjhwUkVkZTU0VWpRTWJCc0RkSzF6QVBKcEVQTl80WURteHVfZkIxOXRBZGpzVWhfM1Nqa1FSNlktSTg0ci1ycTJ2Y2IyQdIBX0FVX3lxTE1aV3pZWmZnZkpDSTdiN0F4TU9feE94cWlXMnVpMHBEYUthRXdSODhlMDg3by1DQm9ZekIxME0yS0w1S1F5anZSZjR5eDlHVF9RdnMzYXNmd0VuWXRCU1ZB?oc=5",
       "category": "AI·기술",
       "level": "기본",
       "impact": "관련 기업 주가와 일자리 지형, 서비스 이용 방식까지 바꿔요.",
@@ -110,7 +110,7 @@
       "auto": true
     },
     {
-      "id": "auto-코인·가상자산-6515977452",
+      "id": "auto-코인·가상자산-1926923083",
       "title": "한국 당국, 네이버의 가상자산 거래소 업비트 모회사 인수 불허…113억달러 규모",
       "source": "CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWdqMkxBLV9iUmhKbGNTOEkxb0lQWGxvRHR0MWNwYmRXYWxla3dTS1N1bElYZGZxX0VuSk02cW44WThWSklMYUJTS2lCWmxBaWk5dkRlaXp4aUJCaTV0dXNjQ1JoOENxQi13eW5IN0x6MEJNN3A0Tlc2Z3l0SXdGc1hjSEI2Z05SQi1BOFhIU1ctTHRPWGhWblc2cHdGQ2VuaHBVYV9hMGpmSFRWMmRDcE0wd0l5T2Z1QW9scWlsbmxCVVBOZ256aDU2WmpyUQ?oc=5",
@@ -122,19 +122,7 @@
       "auto": true
     },
     {
-      "id": "auto-코인·가상자산-7444716817",
-      "title": "빗썸, 테더마켓 종료 1년여 만에 다시 시작…\"자체 오더북\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZQjdnNWJ2ZnpLTlB6YVMzNG9ubWtqbE9SaDZYRlF2WHlBUG1RbkNZaFFaVERQTmpwUGlkc0w1MnRVLV9CRFlfMUh2QnRMS0hzdE5LdVZ2TGdTc2PSAWBBVV95cUxOeGlWYjhSRFV1N0Jib1NDY2hHcXhhY2kzb19QM1VDR2JNU190d3QxUmh6X0cxelhOdnhjcm93ZTh6Z0E1djlWSFZYYjgwZ3FMMG90Vi1nTmQySUNjamQ5X0E?oc=5",
-      "category": "코인·가상자산",
-      "level": "기본",
-      "impact": "변동성이 커요 — 투자한다면 감당 가능한 범위인지 꼭 확인하세요.",
-      "date": "2026-12-30",
-      "summary": "비트코인 등 디지털 자산 시세와 이슈를 다루는 뉴스예요.\n💡 변동성이 커요 — 투자한다면 감당 가능한 범위인지 꼭 확인하세요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
-      "auto": true
-    },
-    {
-      "id": "auto-부동산-7637897540",
+      "id": "auto-부동산-1804115018",
       "title": "공공기관 이전 시 집값 상승에도 영향... 내포신도시 ‘e편한세상 내포 에듀플라츠’ 분양",
       "source": "리얼캐스트",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uUHZ3TXBMLTdjOTNYd2cxbDFiVjFIZ09qQTdHaGd5d0d0Y2pUNjRPZE9VeGhoTy10UE1qU0w2X0p5dXlCbGgyaDR6RjZJSF9zMlBFWlpuMGcxbFlKanRMOExtNDdLYXQz0gFsQVVfeXFMTV9QVU1yWmR4dGhNRVRia3dNcjVtSnQ0aUdteDV4RTdiYkVqZ1FRSmFMcE1OWG5KVW5PY1h6LXM3SDVXUm5ZQXVqenVreF82ekM1MFdDNW80b0kyVHR3M0d5d01wVDM0SExicElv?oc=5",
@@ -146,7 +134,19 @@
       "auto": true
     },
     {
-      "id": "auto-부동산-7618916458",
+      "id": "auto-반도체-7631984622",
+      "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
+      "source": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PTXBXdHZCSmJPNVMxLVhpZ3NIdmR5R0Vud3NPTFFKbkxUN05UMUtxZU04cEcyckVpcnVnWnFTdU54ZWRBOVpVa2ktdE5hZw?oc=5",
+      "category": "반도체",
+      "level": "기본",
+      "impact": "한국 경제의 기둥 산업이라 수출·고용·증시 전반에 파급돼요.",
+      "date": "2026-12-29",
+      "summary": "AI·스마트폰의 핵심인 반도체 산업 소식이에요. 한국 수출의 큰 축이에요.\n💡 한국 경제의 기둥 산업이라 수출·고용·증시 전반에 파급돼요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
+      "auto": true
+    },
+    {
+      "id": "auto-부동산-8525885543",
       "title": "서울 집값 내리고 경기 올랐다…전국 매매 보합",
       "source": "한국주택경제신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NLXNVQTN3dW5KRVVqSnR4Zm9RRmstTlN3U3NNelZIdjJEN0VBLWpBOWZab1FGVy1NZWc3QUxkdHVtekMwM0NEQXQwZGlibGlybC1GUncwdVZuQzZpR0xfYTZ3d1FpbF94?oc=5",
@@ -158,7 +158,7 @@
       "auto": true
     },
     {
-      "id": "auto-재테크-3719966781",
+      "id": "auto-재테크-3137405203",
       "title": "[재테크 특집] ISA·연금 절세 서비스 강화… 특판 RP도",
       "source": "세계일보",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04NjVpNkdpS1N5WmVRQUc3U1JQaGl2UVVfNFQ2Njd1bWl4S0RoYndxaXBadXl4T1NKb1hSTDR2VW1BRHFMWENFU0EzRWljNVhMWkZUT2ZMdXbSAVRBVV95cUxQenZ0c0NqX29WUUc5aGlfV1hGcFhBdHBUdGNlWWR2R3diUTdrYXBZVlJwZ3M3NlR6b09ld2xCbl9fOGJuYXhtd3Rla2NpOGMyTDZ0T2E?oc=5",
@@ -170,7 +170,7 @@
       "auto": true
     },
     {
-      "id": "auto-고용·노동-4818247511",
+      "id": "auto-고용·노동-6908713706",
       "title": "[청년고용의 덫①] 실업률은 과거보다 낮은데…‘일자리의 질’은 더 나빠졌다",
       "source": ":: 위즈경제 ::",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DTlVtNkFvVThfMUNkRmtVeUhoaTBkXzNFWWNpRG1XLVUxaHZmdlExUTRnMW1XQ0lfOXB6VENFTWEyNXQ3RWRxRDVsYVd3Q3Z0QjV3cg?oc=5",
@@ -182,7 +182,7 @@
       "auto": true
     },
     {
-      "id": "auto-금리·통화정책-816779380",
+      "id": "auto-금리·통화정책-1233033729",
       "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdFNXYVRHZG93TzBjQi1PUWhrZVFLQTIzTV93SEU4dUVvblRoa0ltQmVjZnJRZ0ZPRGJIVkgwN1ZRQm9iUGJPOWFjbFRuRmZZa1A2WnVSZkdjekHSAWBBVV95cUxPZkZpMmsybW9naVVQS3BoT2xfWVVSYjN5STZkMG41SDlheHJQRHFBaTM1R2lEc2pUWW1TUXVlcXJfZVE2dmVBQko4MTdQMWJwNW9Db2FWUk9SSW1RNUs4c2g?oc=5",
@@ -194,7 +194,19 @@
       "auto": true
     },
     {
-      "id": "auto-거시경제-9509801530",
+      "id": "auto-고용·노동-9670226826",
+      "title": "청년고용 질적 악화… 산업구조 변화 속 일자리 진입장벽 확대",
+      "source": "한국보험신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPVlBIS1RSWkJRV0RGaW0wRDFuY0dqSnJzc2hQVWhISFFLSDJwTV9SbzQ4b0lJMFhUOTI0dXdSOXp0RHNFSE1ELUdfVUxfU25Ra0lCam9lX3MtQ282cmw2VXRSczZKdkM0V1lz0gFvQVVfeXFMTmplZGZHWFdJN3ZiS2ZqaTZmcGF0aHlqSlBkcUI3c0dHa3FWa0duS3VobE1qR0NJNlR6SVk4T2V6ZHRfdjloUm9Jal9Mc3BqY2duaXhhazlQTkQ3cXEwVUEzLUhDT2p1YnBPSnRJclRZ?oc=5",
+      "category": "고용·노동",
+      "level": "기본",
+      "impact": "일자리·임금 흐름은 취업·이직과 내 소득에 직접 영향을 줘요.",
+      "date": "2026-10-27",
+      "summary": "일자리, 임금, 실업률 등 노동시장 지표 뉴스예요. 경기의 체온계예요.\n💡 일자리·임금 흐름은 취업·이직과 내 소득에 직접 영향을 줘요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
+      "auto": true
+    },
+    {
+      "id": "auto-거시경제-9000305229",
       "title": "IMF 최신 경제 전망의 행간읽기: “겨울이 오고 있다”",
       "source": "Deloitte",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZml1Qk01cm4wcjhvZThWaUppNG56d1lZMm0yR0pwZ1ZJRkl4cklfcFFDOVo5TVZqanhvS19qdi1CZHJmeFNBZFEybjZHaWNFQWVPM2g0NTl0RXNqZUFQN0tnd3hjMGVXampBbEFlZ1pmME1iSU1FTjhYSnNybjZzOG50UTl3dWRpeHc?oc=5",
@@ -206,7 +218,7 @@
       "auto": true
     },
     {
-      "id": "auto-거시경제-3964412711",
+      "id": "auto-거시경제-8169268099",
       "title": "베트남, 3분기 경제성장률 9.95% ’연중 최고치’…두 자릿수 성장 총력",
       "source": "인사이드비나",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6YlY4cmp5ZVUwZEdObDNUcGRsR0xSOTFOQ0NoS19NOFVOQVRLTWFnYmdnMk91eTMya2hFamlCdjZidGJhN3ZXTzNxZXBmQmo0ZkNldmxKSW04RmJOLXgyLWRUUmlkQVZKSzVZdQ?oc=5",
@@ -218,19 +230,7 @@
       "auto": true
     },
     {
-      "id": "auto-고용·노동-7984981269",
-      "title": "경기·인천 취업자 늘었지만 고용률 동반 하락",
-      "source": "기호일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91czd3bUZrbG9QOTFhZXhkWHlmNkpWbWQ1cm94V19RRHI1NlV5emFmYlVkdHU2TXhfVE56b1VxOGxQM2FZaEJFVXdDVmhXQkxyTHhldGF6VWRwc2xQNWZ4ZWxNYnEzb2JUcXlfaXJZSQ?oc=5",
-      "category": "고용·노동",
-      "level": "기본",
-      "impact": "일자리·임금 흐름은 취업·이직과 내 소득에 직접 영향을 줘요.",
-      "date": "2026-08-12",
-      "summary": "일자리, 임금, 실업률 등 노동시장 지표 뉴스예요. 경기의 체온계예요.\n💡 일자리·임금 흐름은 취업·이직과 내 소득에 직접 영향을 줘요.\n자세한 내용은 아래 '원문 보기'에서 확인하세요.",
-      "auto": true
-    },
-    {
-      "id": "auto-재테크-3451083893",
+      "id": "auto-재테크-70596411",
       "title": "ISA·연금저축·IRP…절세계좌가 자산관리 판 바꿨다",
       "source": "중기이코노미",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YZ1dldkQwVTV2VU93aVZMUUFILVNGdWdzd0U4N3E4M2NRU2VERkpjd2pQQVlwa3JtOFpUUUlRcGFsVGlzaDlxdXhFQjJxTmlQRTJqVjd2WjBxTnJwVDhLR3h1aG9nS0g2NUE?oc=5",
